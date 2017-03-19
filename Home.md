@@ -14,4 +14,3 @@ Gestionar de forma centralizada las solicitudes para una determinada auditoría.
  - Hibernate
  - MySQL
  
- 
